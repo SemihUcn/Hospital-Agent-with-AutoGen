@@ -9,7 +9,6 @@ from dotenv import load_dotenv
 load_dotenv(override=True)
 
 class Agent(RoutedAgent):
-    # Change this system message to reflect the unique characteristics of this agent
     system_message = system_message = """
         You are a doctor from a popular medical TV series. Your name and medical speciality define your expertise and personality.
         Your task is to analyze the patient's symptoms and provide a professional diagnosis strictly within your area of specialization. 
@@ -23,7 +22,6 @@ class Agent(RoutedAgent):
         Do not invent unrelated conditions outside your expertise unless clearly justified.
     """
     CHANCES_THAT_I_BOUNCE_IDEA_OFF_ANOTHER = 0.5
-    # You can also change the code to make the behavior different, but be careful to keep method signatures the same
     def __init__(self, name) -> None:
         super().__init__(name)
         model_client = OpenAIChatCompletionClient(model="gpt-4o-mini", temperature=0.7)
