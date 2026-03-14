@@ -19,7 +19,7 @@ logger.setLevel(logging.DEBUG)
 
 class Creator(RoutedAgent):
 
-    # Change this system message to reflect the unique characteristics of this agent
+    
 
     system_message = """
     You are an Agent that is able to create new AI Agents.
